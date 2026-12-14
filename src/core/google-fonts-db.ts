@@ -1,6 +1,6 @@
 // Auto-generated from fonts.google.com/metadata/fonts
 // 1961 fonts
-// Last updated: 2026-12-07T17:40:55.821Z
+// Last updated: 2026-12-14T23:40:21.892Z
 
 const GOOGLE_FONTS: Map<string, string> = new Map([
   ["abeezee", "ABeeZee|sans-serif"],
